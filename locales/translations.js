@@ -1,7 +1,7 @@
 window.KRETA_TRANSLATIONS = {
-  "Kreta 2027 · Thomas & Christoph": {
-    "en": "Crete 2027 · Thomas & Christoph",
-    "gr": "Κρήτη 2027 · Thomas & Christoph"
+  "Kreta 2027 · Christoph & Thomas": {
+    "en": "Crete 2027 · Christoph & Thomas",
+    "gr": "Κρήτη 2027 · Christoph & Thomas"
   },
   "Zum Inhalt springen": {
     "en": "Skip to content",
@@ -59,9 +59,9 @@ window.KRETA_TRANSLATIONS = {
     "en": "Bavarian lozenge flag",
     "gr": "Βαυαρική σημαία με ρόμβους"
   },
-  "Thomas &": {
-    "en": "Thomas &",
-    "gr": "Thomas &"
+  "Christoph &": {
+    "en": "Christoph &",
+    "gr": "Christoph &"
   },
   "Christoph": {
     "en": "Christoph",
@@ -75,13 +75,13 @@ window.KRETA_TRANSLATIONS = {
     "en": "Illustration and restaurant photo of us together",
     "gr": "Εικονογράφηση και κοινή φωτογραφία στο εστιατόριο"
   },
-  "Thomas und Christoph beim Essen am Meer": {
-    "en": "Thomas and Christoph dining by the sea",
-    "gr": "Ο Thomas και ο Christoph τρώνε δίπλα στη θάλασσα"
+  "Christoph und Thomas beim Essen am Meer": {
+    "en": "Christoph and Thomas dining by the sea",
+    "gr": "Ο Christoph και ο Thomas τρώνε δίπλα στη θάλασσα"
   },
-  "Thomas und Christoph damals und heute": {
-    "en": "Thomas and Christoph, then and now",
-    "gr": "Ο Thomas και ο Christoph, τότε και τώρα"
+  "Christoph und Thomas damals und heute": {
+    "en": "Christoph and Thomas, then and now",
+    "gr": "Ο Christoph και ο Thomas, τότε και τώρα"
   },
   "„Der kürzeste Weg zwischen zwei Menschen ist ein Lächeln.“": {
     "en": "“The shortest distance between two people is a smile.”",
@@ -375,9 +375,9 @@ window.KRETA_TRANSLATIONS = {
     "en": "Coming soon.",
     "gr": "Σύντομα."
   },
-  "Thomas & Christoph": {
-    "en": "Thomas & Christoph",
-    "gr": "Thomas & Christoph"
+  "Christoph & Thomas": {
+    "en": "Christoph & Thomas",
+    "gr": "Christoph & Thomas"
   },
   "Κρήτη · 2027": {
     "en": "Crete · 2027",
@@ -739,9 +739,9 @@ window.KRETA_TRANSLATIONS = {
     "en": "Cretan music and dancing: original illustration, not a photograph of the booked house band. The food photographs are our own, taken in Crete.",
     "gr": "Κρητική μουσική και χορός: πρωτότυπη εικονογράφηση, όχι φωτογραφία του συγκροτήματος του χώρου. Οι φωτογραφίες των φαγητών είναι δικές μας, από την Κρήτη."
   },
-  "Eigene Fotos von Thomas und Christoph sowie bestehende eigene Karikaturen und Illustrationen bleiben unverändert.": {
-    "en": "Thomas and Christoph’s own photographs and existing original caricatures and illustrations remain unchanged.",
-    "gr": "Οι δικές μας φωτογραφίες του Thomas και του Christoph καθώς και οι υπάρχουσες πρωτότυπες καρικατούρες και εικονογραφήσεις παραμένουν ως έχουν."
+  "Eigene Fotos von Christoph und Thomas sowie bestehende eigene Karikaturen und Illustrationen bleiben unverändert.": {
+    "en": "Christoph and Thomas’s own photographs and existing original caricatures and illustrations remain unchanged.",
+    "gr": "Οι δικές μας φωτογραφίες του Christoph και του Thomas καθώς και οι υπάρχουσες πρωτότυπες καρικατούρες και εικονογραφήσεις παραμένουν ως έχουν."
   },
   "Eigene Bilder": {
     "en": "Our own images",
